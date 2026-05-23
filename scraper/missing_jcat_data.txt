@@ -1,0 +1,441 @@
+==================================================
+        MISSING JCAT CHRONOLOGICAL DATA REPORT     
+==================================================
+
+The following space probes and destinations had no matching active phases,
+landing dates, or deep space events in Jonathan McDowell's JCAT catalogs.
+These entries were safely excluded from the timeline visualization
+to preserve JCAT database purity.
+
+1. Spacecraft: Pioneer 5
+   Wikipedia: https://en.wikipedia.org/wiki/Pioneer_5
+   Missing Target: Sun
+   Wikipedia Date: March–April 1960
+
+2. Spacecraft: Pioneer-E
+   Wikipedia: https://en.wikipedia.org/wiki/Pioneer_6,_7,_8,_and_9
+   Missing Target: Sun
+   Wikipedia Date: 27 August 1969
+
+3. Spacecraft: BepiColombo (Mercury Cruise
+												System)
+   Wikipedia: https://en.wikipedia.org/wiki/BepiColombo
+   Missing Target: Mercury
+   Wikipedia Date: 1 October 2021
+
+4. Spacecraft: Mio (Mercury Magnetospheric
+														Orbiter)
+   Wikipedia: https://en.wikipedia.org/wiki/BepiColombo#Mio_(Mercury_Magnetospheric_Orbiter)
+   Missing Target: Mercury
+   Wikipedia Date: 21 November 2026 (orbital insertion)
+
+5. Spacecraft: Tyazhely Sputnik
+   Wikipedia: https://en.wikipedia.org/wiki/Tyazhely_Sputnik
+   Missing Target: Venus
+   Wikipedia Date: 4 February 1961
+
+6. Spacecraft: Sputnik 19
+   Wikipedia: https://en.wikipedia.org/wiki/Sputnik_19
+   Missing Target: Venus
+   Wikipedia Date: 25 August 1962
+
+7. Spacecraft: Sputnik 20
+   Wikipedia: https://en.wikipedia.org/wiki/Sputnik_20
+   Missing Target: Venus
+   Wikipedia Date: 1 September 1962
+
+8. Spacecraft: Sputnik 21
+   Wikipedia: https://en.wikipedia.org/wiki/Sputnik_21
+   Missing Target: Venus
+   Wikipedia Date: 12 September 1962
+
+9. Spacecraft: Cosmos
+														21
+   Wikipedia: https://en.wikipedia.org/wiki/Cosmos_21
+   Missing Target: Venus
+   Wikipedia Date: 11 November 1963
+
+10. Spacecraft: Venera
+														1964A
+   Wikipedia: https://en.wikipedia.org/wiki/Venera_1964A
+   Missing Target: Venus
+   Wikipedia Date: 19 February 1964
+
+11. Spacecraft: Cosmos 27
+   Wikipedia: https://en.wikipedia.org/wiki/Cosmos_27
+   Missing Target: Venus
+   Wikipedia Date: 27 March 1964
+
+12. Spacecraft: Zond 1
+   Wikipedia: https://en.wikipedia.org/wiki/Zond_1
+   Missing Target: Venus
+   Wikipedia Date: 1964
+
+13. Spacecraft: Cosmos 96
+   Wikipedia: https://en.wikipedia.org/wiki/Cosmos_96
+   Missing Target: Venus
+   Wikipedia Date: 23 November 1965
+
+14. Spacecraft: Kosmos 167
+   Wikipedia: https://en.wikipedia.org/wiki/Kosmos_167
+   Missing Target: Venus
+   Wikipedia Date: 17 June 1967
+
+15. Spacecraft: Cosmos 359
+   Wikipedia: https://en.wikipedia.org/wiki/Kosmos_359
+   Missing Target: Venus
+   Wikipedia Date: 22 August 1970
+
+16. Spacecraft: Cosmos 482
+   Wikipedia: https://en.wikipedia.org/wiki/Cosmos_482
+   Missing Target: Venus
+   Wikipedia Date: 31 March 1972
+
+17. Spacecraft: Mars 1M No.1
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1M_No.1
+   Missing Target: Mars
+   Wikipedia Date: 10 October 1960
+
+18. Spacecraft: Mars 1M No.2
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1M_No.2
+   Missing Target: Mars
+   Wikipedia Date: 14 October 1960
+
+19. Spacecraft: Mars 1962A
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1962A
+   Missing Target: Mars
+   Wikipedia Date: 24 October 1962
+
+20. Spacecraft: Mars 1962B
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1962B
+   Missing Target: Mars
+   Wikipedia Date: 11 November 1962 (launch)
+
+21. Spacecraft: Mars 1
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1
+   Missing Target: Mars
+   Wikipedia Date: 19 June 1963
+
+22. Spacecraft: Mariner 3
+   Wikipedia: https://en.wikipedia.org/wiki/Mariner_3
+   Missing Target: Mars
+   Wikipedia Date: 5 November 1964
+
+23. Spacecraft: Mars 1969A
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1969A
+   Missing Target: Mars
+   Wikipedia Date: 27 March 1969 (launch)
+
+24. Spacecraft: Mars 1969B
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_1969B
+   Missing Target: Mars
+   Wikipedia Date: 2 April 1969 (launch)
+
+25. Spacecraft: Mariner 8
+   Wikipedia: https://en.wikipedia.org/wiki/Mariner_8
+   Missing Target: Mars
+   Wikipedia Date: 9 May 1971 (launch)
+
+26. Spacecraft: Kosmos 419
+   Wikipedia: https://en.wikipedia.org/wiki/Kosmos_419
+   Missing Target: Mars
+   Wikipedia Date: 10 May 1971 (launch)
+
+27. Spacecraft: Mars 96
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_96
+   Missing Target: Mars
+   Wikipedia Date: 16 November 1996 (launch)
+
+28. Spacecraft: 2001 Mars Odyssey
+   Wikipedia: https://en.wikipedia.org/wiki/2001_Mars_Odyssey
+   Missing Target: Mars
+   Wikipedia Date: 24 October 2001 – still active as of October 2024 [ 27 ]
+
+29. Spacecraft: Fobos-Grunt
+   Wikipedia: https://en.wikipedia.org/wiki/Fobos-Grunt
+   Missing Target: Mars
+   Wikipedia Date: 8 November 2011 (launch)
+
+30. Spacecraft: Fobos-Grunt
+   Wikipedia: https://en.wikipedia.org/wiki/Fobos-Grunt
+   Missing Target: Mars
+   Wikipedia Date: 8 November 2011 (launch)
+
+31. Spacecraft: Mars Science Laboratory
+														Curiosity
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_Science_Laboratory
+   Missing Target: Mars
+   Wikipedia Date: 6 August 2012 –
+
+32. Spacecraft: Mangalyaan  /
+												 Mars Orbiter Mission
+   Wikipedia: https://en.wikipedia.org/wiki/Mangalyaan
+   Missing Target: Mars
+   Wikipedia Date: 24 September 2014 – 27 September 2022
+
+33. Spacecraft: Mars 2020 Perseverance
+   Wikipedia: https://en.wikipedia.org/wiki/Mars_2020
+   Missing Target: Mars
+   Wikipedia Date: 18 February 2021 -
+
+34. Spacecraft: Europa Clipper
+   Wikipedia: https://en.wikipedia.org/wiki/Europa_Clipper
+   Missing Target: Mars
+   Wikipedia Date: 1 March 2025
+
+35. Spacecraft: Europa Clipper
+   Wikipedia: https://en.wikipedia.org/wiki/Europa_Clipper
+   Missing Target: Jupiter
+   Wikipedia Date: 14 October 2024 (launch) 11 April 2030 (planned)
+
+36. Spacecraft: Hera
+   Wikipedia: https://en.wikipedia.org/wiki/Hera_(spacecraft)
+   Missing Target: Mars
+   Wikipedia Date: 12 March 2025
+
+37. Spacecraft: Hera
+   Wikipedia: https://en.wikipedia.org/wiki/Hera_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: 2027
+
+38. Spacecraft: Psyche
+   Wikipedia: https://en.wikipedia.org/wiki/Psyche_(spacecraft)
+   Missing Target: Mars
+   Wikipedia Date: 13 October 2023 (launch) May 2026 (flyby)
+
+39. Spacecraft: Psyche
+   Wikipedia: https://en.wikipedia.org/wiki/Psyche_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: 13 October 2023 (launch)   August 2029 (arrival)
+
+40. Spacecraft: ESCAPADE   Blue
+   Wikipedia: https://en.wikipedia.org/wiki/EscaPADE
+   Missing Target: Mars
+   Wikipedia Date: 13 November 2025 (launch)
+
+41. Spacecraft: ESCAPADE   Gold
+   Wikipedia: https://en.wikipedia.org/wiki/EscaPADE
+   Missing Target: Mars
+   Wikipedia Date: 13 November 2025 (launch)
+
+42. Spacecraft: Clementine
+   Wikipedia: https://en.wikipedia.org/wiki/Clementine_mission
+   Missing Target: Asteroid
+   Wikipedia Date: 1994
+
+43. Spacecraft: PROCYON
+   Wikipedia: https://en.wikipedia.org/wiki/PROCYON
+   Missing Target: Asteroid
+   Wikipedia Date: 12 May 2016 [ 51 ]
+
+44. Spacecraft: Minerva II-1A
+   Wikipedia: https://en.wikipedia.org/wiki/MINERVA-II
+   Missing Target: Asteroid
+   Wikipedia Date: 21 September 2018
+
+45. Spacecraft: Minerva II-1B
+   Wikipedia: https://en.wikipedia.org/wiki/MINERVA-II
+   Missing Target: Asteroid
+   Wikipedia Date: 21 September 2018
+
+46. Spacecraft: Deep Impact
+   Wikipedia: https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: January 2020 [ 53 ]
+
+47. Spacecraft: Deep Impact
+   Wikipedia: https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)
+   Missing Target: Comet
+   Wikipedia Date: July 2005
+
+48. Spacecraft: Near-Earth Asteroid
+														Scout
+   Wikipedia: https://en.wikipedia.org/wiki/Near-Earth_Asteroid_Scout
+   Missing Target: Asteroid
+   Wikipedia Date: 16 November 2022 (launch)
+
+49. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: 1 November 2023
+
+50. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: 20 April 2025
+
+51. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: August 2027
+
+52. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: September 2027
+
+53. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: April 2028
+
+54. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: November 2028
+
+55. Spacecraft: Lucy
+   Wikipedia: https://en.wikipedia.org/wiki/Lucy_(spacecraft)
+   Missing Target: Asteroid
+   Wikipedia Date: March 2033
+
+56. Spacecraft: Brokkr-2
+   Wikipedia: https://en.wikipedia.org/wiki/AstroForge#Odin_(Brokkr-2)
+   Missing Target: Asteroid
+   Wikipedia Date: 27 February 2025 (launch) December 2025 (flyby)
+
+57. Spacecraft: Tianwen-2  (ZhengHe)
+   Wikipedia: https://en.wikipedia.org/wiki/Tianwen-2
+   Missing Target: Asteroid
+   Wikipedia Date: 29 May 2025 (launch)   7 June 2026 (orbit)
+
+58. Spacecraft: Tianwen-2  (ZhengHe)
+   Wikipedia: https://en.wikipedia.org/wiki/Tianwen-2
+   Missing Target: Comet
+   Wikipedia Date: 29 May 2025 (launch)   24 January 2035 (orbit)
+
+59. Spacecraft: Milani
+   Wikipedia: https://en.wikipedia.org/wiki/AIDA_(mission)#Proposed_payload
+   Missing Target: Asteroid
+   Wikipedia Date: 2027
+
+60. Spacecraft: Milani
+   Wikipedia: https://en.wikipedia.org/wiki/AIDA_(mission)#Proposed_payload
+   Missing Target: Asteroid
+   Wikipedia Date: 
+
+61. Spacecraft: Juventas
+   Wikipedia: https://en.wikipedia.org/wiki/Hera_(space_mission)#CubeSat_Juventas
+   Missing Target: Asteroid
+   Wikipedia Date: 2027
+
+62. Spacecraft: OSIRIS-APEX 
+													(formerly OSIRIS-REx)
+   Wikipedia: https://en.wikipedia.org/wiki/OSIRIS-APEX
+   Missing Target: Asteroid
+   Wikipedia Date: 21 April 2029
+
+63. Spacecraft: Pioneer 11
+   Wikipedia: https://en.wikipedia.org/wiki/Pioneer_11
+   Missing Target: Saturn
+   Wikipedia Date: 1 September 1979
+
+64. Spacecraft: Pioneer 11
+   Wikipedia: https://en.wikipedia.org/wiki/Pioneer_11
+   Missing Target: Interstellar
+   Wikipedia Date: 
+
+65. Spacecraft: Galileo Orbiter
+   Wikipedia: https://en.wikipedia.org/wiki/Galileo_(spacecraft)
+   Missing Target: Jupiter
+   Wikipedia Date: 7 December 1995 – 21 September 2003
+
+66. Spacecraft: JUICE
+   Wikipedia: https://en.wikipedia.org/wiki/Jupiter_Icy_Moon_Explorer
+   Missing Target: Jupiter
+   Wikipedia Date: 14 April 2023 (launch)
+
+67. Spacecraft: JUICE
+   Wikipedia: https://en.wikipedia.org/wiki/Jupiter_Icy_Moon_Explorer
+   Missing Target: Jupiter
+   Wikipedia Date: 14 April 2023 (launch)
+
+68. Spacecraft: ICE  (formerly
+													ISEE3)
+   Wikipedia: https://en.wikipedia.org/wiki/International_Cometary_Explorer
+   Missing Target: Comet
+   Wikipedia Date: 11 September 1985
+
+69. Spacecraft: ICE  (formerly
+													ISEE3)
+   Wikipedia: https://en.wikipedia.org/wiki/International_Cometary_Explorer
+   Missing Target: Comet
+   Wikipedia Date: 28 March 1986
+
+70. Spacecraft: Vega 1
+   Wikipedia: https://en.wikipedia.org/wiki/Vega_1
+   Missing Target: Comet
+   Wikipedia Date: 6 March 1986
+
+71. Spacecraft: Suisei
+   Wikipedia: https://en.wikipedia.org/wiki/Suisei_(spacecraft)
+   Missing Target: Comet
+   Wikipedia Date: 8 March 1986
+
+72. Spacecraft: Suisei
+   Wikipedia: https://en.wikipedia.org/wiki/Suisei_(spacecraft)
+   Missing Target: Comet
+   Wikipedia Date: 1998
+
+73. Spacecraft: Suisei
+   Wikipedia: https://en.wikipedia.org/wiki/Suisei_(spacecraft)
+   Missing Target: Comet
+   Wikipedia Date: 1998
+
+74. Spacecraft: Vega 2
+   Wikipedia: https://en.wikipedia.org/wiki/Vega_2
+   Missing Target: Comet
+   Wikipedia Date: 9 March 1986
+
+75. Spacecraft: Sakigake
+   Wikipedia: https://en.wikipedia.org/wiki/Sakigake
+   Missing Target: Comet
+   Wikipedia Date: March 1986
+
+76. Spacecraft: Sakigake
+   Wikipedia: https://en.wikipedia.org/wiki/Sakigake
+   Missing Target: Comet
+   Wikipedia Date: 1996
+
+77. Spacecraft: Sakigake
+   Wikipedia: https://en.wikipedia.org/wiki/Sakigake
+   Missing Target: Comet
+   Wikipedia Date: 1998
+
+78. Spacecraft: Giotto
+   Wikipedia: https://en.wikipedia.org/wiki/Giotto_mission
+   Missing Target: Comet
+   Wikipedia Date: 14 March 1986
+
+79. Spacecraft: Giotto
+   Wikipedia: https://en.wikipedia.org/wiki/Giotto_mission
+   Missing Target: Comet
+   Wikipedia Date: 10 July 1992
+
+80. Spacecraft: CONTOUR
+   Wikipedia: https://en.wikipedia.org/wiki/CONTOUR
+   Missing Target: Comet
+   Wikipedia Date: 2003
+
+81. Spacecraft: CONTOUR
+   Wikipedia: https://en.wikipedia.org/wiki/CONTOUR
+   Missing Target: Comet
+   Wikipedia Date: 2006
+
+82. Spacecraft: CONTOUR
+   Wikipedia: https://en.wikipedia.org/wiki/CONTOUR
+   Missing Target: Comet
+   Wikipedia Date: 2008
+
+83. Spacecraft: Deep Impact 
+												( redesignated  EPOXI )
+   Wikipedia: https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)
+   Missing Target: Comet
+   Wikipedia Date: 4 November 2010
+
+84. Spacecraft: Stardust  ( redesignated
+													 NExT )
+   Wikipedia: https://en.wikipedia.org/wiki/Stardust_(spacecraft)
+   Missing Target: Comet
+   Wikipedia Date: 14 February 2011
+

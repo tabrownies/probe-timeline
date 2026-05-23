@@ -1,0 +1,2103 @@
+{
+  "probes": [
+    {
+      "name": "Mariner 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_2",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%202.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1962-12-12",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 4",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_4",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%203%20and%204.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1965-07-12",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Zond 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zond_2",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zond%202.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1965-08-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer 6(A)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_6,_7,_8,_and_9",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pioneer-6-9.jpg",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1965-12-16",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_2",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Zond%202.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1966-02-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 3",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_3",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/1966_CPA_3379.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1966-02-28",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer 7(B)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_6,_7,_8,_and_9",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pioneer-6-9.jpg",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1966-08-17",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 4",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_4",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venera-4%20capsule%20in%20museum.JPG",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1967-10-17",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 5",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_5",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%2005.PNG",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1967-10-18",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer 8(C)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_6,_7,_8,_and_9",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pioneer-6-9.jpg",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1967-12-13",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer 9(D)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_6,_7,_8,_and_9",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Pioneer-6-9.jpg",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1968-11-08",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 5",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_5",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Soviet%20Union%201969%20CPA%203821%20stamp%20%28Space%20Probe%2C%20Space%20Capsule%20and%20Orbits%29.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1969-05-15",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 6",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_6",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Soviet%20Union%201969%20CPA%203820%20stamp%20%28USSR%20Emblems%20Dropped%20on%20Venus%2C%20Radiotelescope%20and%20Orbits%29.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1969-05-16",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 6",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_6_and_7",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner6.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1969-07-30",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 7",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_6_and_7",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner6.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1969-08-04",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 7",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_7",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/1972%20CPA%204166.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1970-12-13",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 9",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_9",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner09.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1971-11-12",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_2",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1972_CPA_4113.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1971-11-23",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars 3",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_3",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/1972_CPA_4114.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1971-11-30",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 8",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_8",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1972-07-20",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer 10",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_10",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%2010%20-%20Pioneer%2011%20-%20mission%20patch%20-%20Pioneer%20patch.png",
+      "destinations": [
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "1973-10-01",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1974-02-12",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 10",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_10",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%2010.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1974-02-04",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Mercury",
+          "specific_target": "Mercury",
+          "date": "1974-03-29",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mariner 1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariner_1",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariner%202%20Engineering%20Model.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1974-02-04",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars 4",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_4",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%204-5.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1974-02-08",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars 5",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_5",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%204-5.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1974-02-11",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars 7",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_7",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%206.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1974-03-04",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars 6",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_6",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%206.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1974-03-07",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer 11",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_11",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%2010%20-%20Pioneer%2011%20-%20mission%20patch%20-%20Pioneer%20patch.png",
+      "destinations": [
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "1974-10-03",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Helios A",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Helios_probes",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1974-12-10",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 9",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_9",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venera9superficie.png",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1975-10-18",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_1",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venera%201%20%28a%29%20%28Memorial%20Museum%20of%20Astronautics%29.JPG",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1975-10-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 10",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_10",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%22%D0%92%D0%B5%D0%BD%D0%B5%D1%80%D0%B0-10%22.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1975-10-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Helios B",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Helios_B",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1976-01-15",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Viking 1 Orbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Viking_1",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Viking%20spacecraft.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1976-06-18",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Viking 2 Orbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Viking_2",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Viking%20spacecraft.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1976-08-03",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "ISEE-3",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ISEE-3",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ISEE-3.gif",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1978-08-13",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer Venus Orbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_Venus_Orbiter",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%20Venus%20orbiter.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1978-12-01",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Pioneer Venus\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tMultiprobe",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pioneer_Venus_Multiprobe",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%20Venus%20Multiprobe%20spacecraft.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1978-12-07",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 12",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_12",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cut-away%20model%20of%20a%20Soviet%20Venera%2012%20lander.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1978-12-18",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 11",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_11",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venus%2012.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1978-12-22",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Voyager 1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Voyager_1",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Voyager%20spacecraft.jpg",
+      "destinations": [
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "1979-01-12",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Saturn",
+          "specific_target": "Saturn",
+          "date": "1980-09-25",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2012-08-25",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2012-08-25",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Voyager 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Voyager_2",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Voyager%20spacecraft.jpg",
+      "destinations": [
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "1979-04-30",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Saturn",
+          "specific_target": "Saturn",
+          "date": "1981-06-18",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Uranus",
+          "specific_target": "Uranus",
+          "date": "1985-12-01",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Neptune",
+          "specific_target": "Neptune",
+          "date": "1989-06-06",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2018-11-05",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2018-11-05",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2018-11-05",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2018-11-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 13",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_13",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/1982%20CPA%205278.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1982-02-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 14",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_14",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/1982_CPA_5278.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1982-03-02",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 15",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_15",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/VenusTopoVenera.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1983-10-07",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venera 16",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venera_16",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/VenusTopoVenera.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1983-10-11",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Vega\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vega_1",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Vega%201.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1985-06-07",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Vega\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vega_2",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Vega%20model%20-%20Udvar-Hazy%20Center.JPG",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1985-06-11",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Phobos 1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phobos_1",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Phobos%20Marte.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1989-01-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Phobos 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phobos_2",
+      "origins": [
+        "ROSCOSMOS"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Phobos%20Marte.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1989-01-24",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Galileo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Artwork_Galileo-Io-Jupiter.JPG",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1990-02-08",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "(951) Gaspra",
+          "date": "1991-10-29",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Magellan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magellan_probe",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1990-08-08",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Ulysses (first pass)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ulysses_probe",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1990-10-06",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "1991-12-28",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1992-03-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Ulysses (second pass)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ulysses_probe",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1990-10-06",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "1991-12-28",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1992-03-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Ulysses (third pass)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ulysses_probe",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1990-10-06",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Observer",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Observer",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Observer.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1993-08-19",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "WIND",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/WIND_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1994-11-02",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "SOHO",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solar_and_Heliospheric_Observatory",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NASA%20SOHO%20spacecraft.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1995-12-02",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "NEAR Shoemaker",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/NEAR_Shoemaker",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NEAR%20Shoemaker%20insignia.png",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Mathilde",
+          "date": "1997-06-27",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Pathfinder",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Pathfinder",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Pathfinder%20Insignia.png",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1997-07-04",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "ACE",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Advanced_Composition_Explorer",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/ACE%20spacecraft%20model.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "1997-08-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Global Surveyor",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Global_Surveyor",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Global%20Surveyor%20-%20patch%20transparent.png",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1997-09-07",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Cassini",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+      "origins": [
+        "NASA",
+        "ESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Cassini%20spacecraft%20model.png",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "1998-04-24",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "2000-11-05",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Saturn",
+          "specific_target": "Saturn",
+          "date": "2004-06-11",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "-",
+          "date": "2017-09-15",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Saturn",
+          "specific_target": "Saturn",
+          "date": "2017-09-15",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Deep Space 1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deep_Space_1",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Deep%20Space%201%20-%20ds1logo.png",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Braille",
+          "date": "1999-07-29",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "Braille",
+          "date": "1999-07-29",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Climate Orbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Climate%20Orbiter%202.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1999-09-19",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Polar Lander",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Polar_Lander",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20polar%20lander.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "1999-12-01",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Genesis",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Genesis_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/GenSC_collection2_150dpi.jpg",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2001-08-09",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Nozomi",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nozomi_(probe)",
+      "origins": [
+        "JAXA",
+        "ISA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2003-12-09",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Express",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Express",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Express%20illustration%20highlighting%20MARSIS%20antenna.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2003-12-20",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Exploration Rover -A \" Spirit \"",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NASA%20Mars%20Rover.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2003-12-30",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Stardust",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Stardust_-_Concepcao_artistica.jpg",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "81P/Wild 2",
+          "date": "2004-01-02",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "81P/Wild 2",
+          "date": "2004-01-02",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "9P/Tempel 1",
+          "date": "2011-02-15",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "9P/Tempel 1",
+          "date": "2011-02-15",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Exploration Rover -B \" Opportunity \"",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Exploration_Rover",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/NASA%20Mars%20Rover.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2004-01-20",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Huygens",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huygens_(spacecraft)",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Huygens_probe_model.jpg",
+      "destinations": [
+        {
+          "location": "Saturn",
+          "specific_target": "Saturn",
+          "date": "2004-02-20",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Impactor",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deep_Impact_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Deep_Impact.jpg",
+      "destinations": [
+        {
+          "location": "Comet",
+          "specific_target": "9P/Tempel 1",
+          "date": "2005-07-04",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Hayabusa",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hayabusa",
+      "origins": [
+        "JAXA",
+        "ISA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Hayabusa%20hover.jpg",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Itokawa",
+          "date": "2005-09-11",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "MINERVA",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/MINERVA_(spacecraft)",
+      "origins": [
+        "JAXA",
+        "ISA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Itokawa",
+          "date": "2005-11-01",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Mars Reconnaissance\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tOrbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mars_Reconnaissance_Orbiter",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Reconnaissance%20Orbiter%20insignia.png",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2006-03-06",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Venus Express",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venus_Express",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Venus%20Express%20in%20orbit%20%28crop%29.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2006-04-08",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "MESSENGER",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/MESSENGER",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/MESSENGER%20mission%20emblem.png",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2006-10-23",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Mercury",
+          "specific_target": "Mercury",
+          "date": "2008-01-14",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "STEREO A",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/STEREO",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/STEREO%20spacecraft%20model%202.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2006-10-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "STEREO B",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/STEREO",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/STEREO%20spacecraft%20model%202.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2006-10-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "New Horizons",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Horizons",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/New%20Horizons%20-%20Logo2%20big.png",
+      "destinations": [
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "2007-01-27",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2007-04-01",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Pluto",
+          "specific_target": "Pluto",
+          "date": "2015-07-08",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2015-07-20",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "Arrokoth",
+          "date": "2019-01-01",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Kuiper",
+          "specific_target": "Arrokoth",
+          "date": "2019-01-01",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Interstellar",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2019-01-01",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Rosetta",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rosetta_spacecraft_model.png",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2007-02-23",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "Steins",
+          "date": "2008-09-05",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "Steins",
+          "date": "2008-09-05",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "Lutetia",
+          "date": "2010-07-10",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "Lutetia",
+          "date": "2010-07-10",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "67P/",
+          "date": "2016-04-02",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "67P/",
+          "date": "2016-04-02",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "67P/",
+          "date": "2016-09-30",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Comet",
+          "specific_target": "67P/",
+          "date": "2016-09-30",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Phoenix_landing.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2008-05-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Dawn",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dawn_Mission",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2009-02-13",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Asteroid",
+          "specific_target": "Vesta",
+          "date": "2011-06-27",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Akatsuki (PLANET-C)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akatsuki_(probe)",
+      "origins": [
+        "JAXA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2010-12-03",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "IKAROS",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/IKAROS",
+      "origins": [
+        "JAXA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/IKAROS%20solar%20sail.jpg",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2010-12-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Shin'en (UNITEC-1)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shin%27en_(spacecraft)",
+      "origins": [
+        "OTHER"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2010-12-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Chang'e 2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chang%27e_2",
+      "origins": [
+        "CNSA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chang%27e-2_mockup_at_BASM.jpg",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Toutatis",
+          "date": "2012-12-13",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "MAVEN",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/MAVEN",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/MAVEN%20Mission%20Logo.png",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2014-09-18",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Philae",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Philae_lander_%28transparent_bg%29.png",
+      "destinations": [
+        {
+          "location": "Comet",
+          "specific_target": "-",
+          "date": "2014-11-12",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "DSCOVR",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deep_Space_Climate_Observatory",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/DSCOVR%20Logo%20%28transparent%20bg%29.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2015-02-12",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Juno",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juno_(spacecraft)",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Juno_spacecraft_model_1.png",
+      "destinations": [
+        {
+          "location": "Jupiter",
+          "specific_target": "Jupiter",
+          "date": "2016-04-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "ExoMars\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tTrace Gas Orbiter  ( ExoMars 2016 )",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ExoMars_Trace_Gas_Orbiter",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2016-10-16",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Hayabusa2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hayabusa2",
+      "origins": [
+        "JAXA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/%E3%81%AF%E3%82%84%E3%81%B6%E3%81%952.jpg",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Ryugu",
+          "date": "2018-06-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "DCAM-3",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hayabusa2#Science_payload",
+      "origins": [
+        "JAXA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Ryugu",
+          "date": "2018-06-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Minerva II-2",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/MINERVA-II",
+      "origins": [
+        "JAXA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Ryugu",
+          "date": "2018-06-21",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Parker Solar Probe",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Parker%20Solar%20Probe%20insignia.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2018-08-12",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2018-10-02",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2019-12-27",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2020-07-10",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2020-07-11",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "MASCOT",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hayabusa2#Science_payload",
+      "origins": [
+        "ESA",
+        "CNSA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "-",
+          "date": "2018-10-03",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "InSight",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/InSight",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/InSight%20Mission%20Logo.svg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2018-11-22",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "OSIRIS-REx",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/OSIRIS-REx",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/OSIRIS-REx%20mission%20logo%20%28circa%202015%29.png",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Bennu",
+          "date": "2018-12-01",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "SCI",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hayabusa2#Science_payload",
+      "origins": [
+        "JAXA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "-",
+          "date": "2019-04-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Solar Orbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solar_Orbiter",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Solar%20Orbiter%20ESA20813950.jpg",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2020-02-10",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2020-12-26",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2020-12-28",
+          "is_gravity_assist": false
+        },
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2021-08-08",
+          "is_gravity_assist": true
+        },
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2021-08-10",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "BepiColombo (first pass)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BepiColombo",
+      "origins": [
+        "ESA",
+        "JAXA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo%20spacecraft%20model.png",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2020-10-13",
+          "is_gravity_assist": true
+        }
+      ]
+    },
+    {
+      "name": "BepiColombo (second pass)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BepiColombo",
+      "origins": [
+        "ESA",
+        "JAXA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo%20spacecraft%20model.png",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2020-10-13",
+          "is_gravity_assist": true
+        }
+      ]
+    },
+    {
+      "name": "Emirates Mars Mission",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission",
+      "origins": [
+        "UAESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Emirates%20Mars%20Mission%20mockup%20at%20IAC%202021%2001%20%28cropped%29.jpg",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2021-02-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Tianwen-1  orbiter",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianwen-1",
+      "origins": [
+        "CNSA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Tianwen%201%20ground%20test.png",
+      "destinations": [
+        {
+          "location": "Mars",
+          "specific_target": "Mars",
+          "date": "2021-02-05",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "DART",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/DART%20hz%20logo%20multi%20dark.png",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Didymos",
+          "date": "2022-09-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "LICIACube",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/LICIACube",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Dart%20header%202%20%281%29%20%28cropped%29%20%28cropped%29.jpg",
+      "destinations": [
+        {
+          "location": "Asteroid",
+          "specific_target": "Didymos",
+          "date": "2022-09-26",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Aditya-L1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aditya-L1",
+      "origins": [
+        "ISRO"
+      ],
+      "patch_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Aditya%20L1%20logo.png",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2023-09-19",
+          "is_gravity_assist": false
+        }
+      ]
+    },
+    {
+      "name": "Juice",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jupiter_Icy_Moon_Explorer",
+      "origins": [
+        "ESA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Venus",
+          "specific_target": "Venus",
+          "date": "2025-08-29",
+          "is_gravity_assist": true
+        }
+      ]
+    },
+    {
+      "name": "SWFO-L1",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Space_Weather_Follow_On-Lagrange_1",
+      "origins": [
+        "NASA"
+      ],
+      "patch_url": "",
+      "destinations": [
+        {
+          "location": "Sun",
+          "specific_target": "Heliocentric Orbit",
+          "date": "2025-09-25",
+          "is_gravity_assist": false
+        }
+      ]
+    }
+  ]
+}

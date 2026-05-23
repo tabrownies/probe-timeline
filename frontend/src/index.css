@@ -1,0 +1,322 @@
+:root {
+  --bg-color: #0b0f19;
+  --text-color: #e2e8f0;
+  --accent-color: #38bdf8;
+  --grid-line: rgba(255, 255, 255, 0.1);
+  --glass-bg: rgba(15, 23, 42, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* Disable main window scrolling */
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(56, 189, 248, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(167, 139, 250, 0.05) 0%, transparent 50%);
+}
+
+.app-container {
+  height: 100vh;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.header h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.2rem;
+}
+
+.header p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+.controls {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.85); /* Darker glass for floating visibility */
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 200px;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+.controls .control-btn {
+  width: 100%;
+  text-align: center;
+}
+
+.control-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.control-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.control-btn.active {
+  background: var(--accent-color);
+  color: #000;
+}
+
+main {
+  flex-grow: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Timeline Layout */
+.timeline-container {
+  position: relative;
+  width: 100%;
+  flex-grow: 1;
+  overflow: auto; /* Enable both vertical and horizontal scrollbars */
+}
+
+.timeline-grid {
+  display: grid;
+  min-width: 1200px;
+  border-left: 2px solid var(--grid-line);
+  border-bottom: 2px solid var(--grid-line);
+  position: relative;
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 100% 60px, 100px 100%; /* Rows are 60px high, cols 100px wide */
+}
+
+/* Y-Axis Labels */
+.y-axis-labels {
+  position: sticky;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 150px;
+  background: var(--bg-color); /* Hide grid lines under labels */
+  border-right: 2px solid var(--grid-line);
+  z-index: 300; /* Render on top of plot-area probe patches (z-index 10-150) */
+  display: flex;
+  flex-direction: column;
+}
+
+.y-label {
+  display: flex;
+  align-items: center;
+  padding-right: 1rem;
+  justify-content: flex-end;
+  font-weight: 600;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* X-Axis Labels (Years) */
+.x-axis-labels {
+  display: flex;
+  border-top: 2px solid var(--grid-line);
+  position: sticky;
+  bottom: 0;
+  background: #000000; /* Solid black background */
+  z-index: 350; /* Make sure it stays on top of probe icons (z-index 10-150) and Y-axis sticky labels (z-index 300) */
+  padding-bottom: 1.5rem; /* Solid black all the way to the bottom viewport boundary with zero scroll peek-through */
+}
+
+.x-axis-spacer {
+  position: sticky;
+  left: 0;
+  width: 150px;
+  flex-shrink: 0;
+  background: #000000; /* Solid black to match footer */
+  z-index: 360;
+  border-right: 2px solid var(--grid-line); /* Continuous vertical line matching Y-axis border */
+}
+
+.x-label {
+  width: 100px; /* matches grid col width */
+  text-align: center;
+  padding-top: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+/* Plot Points (Patches) */
+.plot-area {
+  position: absolute;
+  top: 0;
+  left: 150px; /* Offset by y-axis width */
+  right: 0;
+  bottom: 0;
+  pointer-events: none; /* Let hover pass to items */
+}
+
+.probe-patch {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-color: #1e293b;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), z-index 0s;
+}
+
+.probe-patch:hover {
+  transform: translate(-50%, -50%) scale(1.5);
+  z-index: 500 !important; /* Elevate stacking context above Y-axis sticky labels (z-index 300) when active */
+}
+
+.probe-patch-highlight {
+  transform: translate(-50%, -50%) scale(1.4) !important;
+  border-color: #00e5ff !important;
+  box-shadow: 0 0 15px #00e5ff, 0 4px 8px rgba(0, 0, 0, 0.6) !important;
+}
+
+.tooltip {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  width: 250px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+  pointer-events: none;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  z-index: 400; /* Render on top of sticky Y-axis labels (z-index 300) */
+}
+
+.tooltip-above {
+  bottom: 120%;
+}
+.probe-patch:hover .tooltip-above {
+  opacity: 1;
+  visibility: visible;
+  bottom: 135%;
+}
+
+.tooltip-below {
+  top: 120%;
+}
+.probe-patch:hover .tooltip-below {
+  opacity: 1;
+  visibility: visible;
+  top: 135%;
+}
+
+.tooltip h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.tooltip p {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-bottom: 0.2rem;
+}
+
+/* Print Styles */
+@media print {
+  @page {
+    size: landscape;
+    margin: 0; /* Remove default margins */
+  }
+
+  body {
+    background-color: #fff !important; /* Force white bg for print */
+    background-image: none !important;
+    color: #000 !important;
+  }
+
+  /* Hide UI controls */
+  .controls, .header p {
+    display: none !important;
+  }
+  
+  .app-container {
+    padding: 0;
+  }
+
+  .header h1 {
+    -webkit-text-fill-color: #000 !important;
+    font-size: 2rem;
+    margin-top: 1rem;
+  }
+
+  .timeline-grid {
+    border-color: #ccc !important;
+    background-image: linear-gradient(#eee 1px, transparent 1px),
+                      linear-gradient(90deg, #eee 1px, transparent 1px) !important;
+    page-break-inside: avoid;
+  }
+
+  .y-axis-labels {
+    background: #fff !important;
+    border-right-color: #ccc !important;
+  }
+
+  .y-label, .x-label {
+    color: #000 !important;
+  }
+
+  .probe-patch {
+    border-color: #000 !important;
+    box-shadow: none !important;
+  }
+
+  /* Expand timeline to fit page */
+  .timeline-container {
+    overflow: visible !important;
+    width: 100% !important;
+  }
+}

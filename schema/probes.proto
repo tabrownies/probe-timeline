@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+package probes;
+
+enum Origin {
+  ORIGIN_UNKNOWN = 0;
+  ORIGIN_NASA = 1;
+  ORIGIN_ESA = 2;
+  ORIGIN_ROSCOSMOS = 3; // Soviet Union / Russia
+  ORIGIN_CNSA = 4;      // China
+  ORIGIN_ISRO = 5;      // India
+  ORIGIN_JAXA = 6;      // Japan
+  ORIGIN_UAESA = 8;     // UAE Space Agency / MBRSC
+  ORIGIN_KARI = 9;      // Korea Aerospace Research Institute
+  ORIGIN_ISA = 10;      // Israel Space Agency / SpaceIL
+  ORIGIN_OTHER = 7;
+}
+
+enum GeneralLocation {
+  LOC_UNKNOWN = 0;
+  LOC_SUN = 1;
+  LOC_MERCURY = 2;
+  LOC_VENUS = 3;
+  LOC_EARTH = 4;
+  LOC_MARS = 5;
+  LOC_JUPITER = 6;
+  LOC_SATURN = 7;
+  LOC_URANUS = 8;
+  LOC_NEPTUNE = 9;
+  LOC_MOON = 10;
+  LOC_ASTEROID_BELT = 11;
+  LOC_PLUTO = 12;
+  LOC_OTHER_OBJECTS = 13; // Comets, Kuiper Belt Objects, etc.
+  LOC_INTERSTELLAR = 14;
+}
+
+message Date {
+  int32 year = 1;
+  int32 month = 2; // 1-12, 0 if unknown
+  int32 day = 3;   // 1-31, 0 if unknown
+}
+
+message Destination {
+  string specific_location = 1; // e.g., "Titan"
+  GeneralLocation general_location = 2;
+  Date date = 3;
+}
+
+message Probe {
+  string name = 1;
+  string wikipedia_url = 2;
+  repeated Origin origins = 3;
+  string patch_image_url = 4;
+  repeated Destination destinations = 5;
+}
+
+message ProbeDatabase {
+  repeated Probe probes = 1;
+}

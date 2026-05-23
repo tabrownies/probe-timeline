@@ -1,0 +1,26 @@
+{
+  "name": "spaceprobes-root",
+  "version": "1.0.0",
+  "description": "Monorepo root for the Space Probes Chronological Timeline & Scraper pipeline",
+  "private": true,
+  "scripts": {
+    "setup:python": "pip3 install -r scraper/requirements.txt || pip install -r scraper/requirements.txt",
+    "setup:data": "python3 scraper/generate_database.py || python scraper/generate_database.py",
+    "setup:frontend": "npm install --prefix frontend",
+    "setup": "npm run setup:python && npm run setup:data && npm run setup:frontend && npm run build && echo '\n🎉 Setup complete! Run \"npm start\" to launch the interactive visualization local server.'",
+    "build": "npm run setup:data && npm --prefix frontend run build",
+    "start": "npm --prefix frontend run dev"
+  },
+  "keywords": [
+    "spacecraft",
+    "timeline",
+    "wikipedia-scraper",
+    "wikidata",
+    "jcat",
+    "react",
+    "vite",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
